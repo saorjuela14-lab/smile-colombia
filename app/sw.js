@@ -1,5 +1,5 @@
 /* Cascarón offline de la app. No sincroniza formularios ni datos de salud. */
-var CACHE = "smile-colombia-app-v2";
+var CACHE = "smile-colombia-app-v3";
 var ASSETS = [
   "./index.html",
   "./servicios.html",
@@ -29,7 +29,9 @@ var ASSETS = [
   "../brand/favicon.svg",
   "../brand/icono-app-180.png",
   "../brand/icono-app-192.png",
-  "../brand/icono-app-512.png"
+  "../brand/icono-app-512.png",
+  "../brand/icono-maskable-192.png",
+  "../brand/icono-maskable-512.png"
 ];
 
 self.addEventListener("install", function (event) {
