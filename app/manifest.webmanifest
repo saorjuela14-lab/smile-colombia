@@ -1,0 +1,31 @@
+{
+  "name": "SMILE COLOMBIA+",
+  "short_name": "SMILE+",
+  "description": "Plataforma de servicios en Barranquilla. Fase 1: catálogo y módulo dental completo, con cotización de referencia y pantallas de ejemplo, sin cuenta.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5EFE3",
+  "theme_color": "#171512",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "../brand/icono-app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../brand/icono-app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../brand/icono-app-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

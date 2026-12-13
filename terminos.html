@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
+<script>(function(){var l="en";try{var s=localStorage.getItem("lang");if(s==="es"||s==="en")l=s;else if((navigator.language||"").toLowerCase().indexOf("es")===0)l="es";}catch(e){}document.documentElement.lang=l;})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Términos y condiciones · SMILE COLOMBIA+</title>
 <link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
@@ -9,140 +10,64 @@
 <link rel="apple-touch-icon" href="brand/icono-app-180.png">
 <meta name="theme-color" content="#171512">
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/components.css">
 
-<style>
-:root{
-  /* Tokens v2 — 1 neutro + 1 acento */
-  --bone:#F5EFE3; --paper:#FCFAF4; --ink:#171512; --muted:#57514A; --rule:#171512; --hair:#D3CBBB;
-  --accent:#A94700; --accent-ink:#8A3B00; --on-accent:#FFFFFF; --focus:#171512; --sea:#0D5C75;
-  --font-display:"Archivo","Arial Narrow",Arial,sans-serif;
-  --font-body:"Archivo",Arial,sans-serif;
-  --font-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-  /* escala 4/8 */
-  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
-  /* escala tipográfica (1.25) */
-  --t-mono:.75rem;--t-sm:.875rem;--t-base:1rem;--t-md:1.125rem;--t-lg:1.5rem;--t-xl:2.25rem;--t-2xl:clamp(2.5rem,6.4vw,5rem);
-  --r-0:0;--r-pill:999px;--bw:1px;--max:1200px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:var(--font-body);font-variation-settings:"wdth" 100;color:var(--ink);background:var(--bone);line-height:1.6;font-size:var(--t-base);overflow-wrap:break-word}
-img{max-width:100%;display:block}
-a{color:var(--accent-ink);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-h1,h2,h3,h4{font-family:var(--font-display);margin:0 0 var(--s4);line-height:.95;text-transform:uppercase;font-weight:900;font-stretch:75%;font-variation-settings:"wdth" 75;letter-spacing:-.01em}
-h1{font-size:var(--t-2xl)}
-h2{font-size:clamp(2rem,4.6vw,3.5rem)}
-h3{font-size:var(--t-lg);line-height:1}
-p{margin:0 0 var(--s4)}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s5)}
-.mono,.eyebrow,.tag,.spec,.meta{font-family:var(--font-mono);font-size:var(--t-mono);letter-spacing:.06em;text-transform:uppercase;font-weight:500}
-.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bone);padding:var(--s2) var(--s3);z-index:100}
-.skip:focus{left:var(--s2);top:var(--s2)}
-html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"]{display:none!important}
-.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
-.btn:focus-visible,.lang button:focus-visible,.pill:focus-visible{border-radius:var(--r-pill)}
-footer :focus-visible,.cta :focus-visible,.mvp :focus-visible{outline-color:var(--bone)}
-/* MVP banner */
-.mvp{background:var(--ink);color:var(--bone);font-family:var(--font-mono);font-size:var(--t-mono);letter-spacing:.04em;text-align:center;padding:var(--s2) var(--s4);line-height:1.5}
-.mvp b{color:var(--bone);background:var(--accent);padding:0 var(--s1)}
-/* Header / nav pill */
-header{position:sticky;top:0;z-index:50;background:var(--bone);border-bottom:var(--bw) solid var(--rule)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:64px;flex-wrap:wrap}
-.logo{display:inline-flex;align-items:center;gap:var(--s2);font-family:var(--font-display);font-weight:900;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:1.375rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
-.logo .mark{display:inline-grid;place-items:center;width:28px;height:28px;background:var(--accent);color:var(--on-accent);font-size:1rem;border-radius:var(--r-pill)}
-.logo small{font-family:var(--font-mono);font-size:var(--t-mono);font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.menu{display:flex;gap:var(--s1);list-style:none;margin:0;padding:var(--s1);border:var(--bw) solid var(--rule);border-radius:var(--r-pill)}
-.menu a{display:block;color:var(--ink);text-decoration:none;font-size:var(--t-sm);font-weight:600;padding:var(--s2) var(--s4);border-radius:var(--r-pill)}
-.menu a:hover{background:var(--ink);color:var(--bone)}
-.nav-right{display:flex;align-items:center;gap:var(--s2)}
-.lang{display:inline-flex;border:var(--bw) solid var(--rule);border-radius:var(--r-pill);padding:2px}
-.lang button{border:0;background:transparent;padding:var(--s1) var(--s3);font-family:var(--font-mono);font-size:var(--t-mono);font-weight:700;color:var(--ink);cursor:pointer;border-radius:var(--r-pill)}
-.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bone)}
-.menu-toggle{display:none;align-items:center;gap:var(--s2);border:var(--bw) solid var(--rule);background:transparent;color:var(--ink);border-radius:var(--r-pill);padding:var(--s2) var(--s4);font-family:var(--font-mono);font-size:var(--t-mono);text-transform:uppercase;font-weight:700;cursor:pointer}
-.menu-toggle svg{width:14px;height:14px}
-/* Buttons pill + icon */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s3);padding:var(--s3) var(--s3) var(--s3) var(--s5);border-radius:var(--r-pill);font-weight:700;text-decoration:none;border:var(--bw) solid var(--ink);cursor:pointer;font-size:var(--t-base);font-family:var(--font-body);transition:background .15s,color .15s}
-.btn .ico{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:var(--r-pill);background:var(--bone);color:var(--ink);flex:none}
-.btn .ico svg{width:14px;height:14px}
-.btn-wa{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.btn-wa:hover{background:var(--ink);border-color:var(--ink)}
-.btn-ghost{background:transparent;color:var(--ink)}
-.btn-ghost .ico{background:var(--ink);color:var(--bone)}
-.btn-ghost:hover{background:var(--ink);color:var(--bone)}
-.btn-sm{padding:var(--s2) var(--s4);font-size:var(--t-sm)}
-.btn svg.wa{width:18px;height:18px}
-/* Spec strip */
-.spec{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:var(--bw) solid var(--rule)}
-.spec div{padding:var(--s3) var(--s5);border-right:var(--bw) solid var(--rule);color:var(--ink)}
-.spec div:last-child{border-right:0}
-.spec dt{color:var(--muted);margin:0 0 2px}
-.spec dd{margin:0;font-weight:700}
-/* Frames with + corners */
-.frame{position:relative;border:var(--bw) solid var(--rule)}
-.frame::before,.frame::after{content:"+";position:absolute;font-family:var(--font-mono);font-size:16px;line-height:1;color:var(--ink);background:var(--bone);padding:0 2px}
-.frame::before{top:-9px;left:-7px}
-.frame::after{bottom:-9px;right:-7px}
-/* Section heads numbered */
-section{padding:var(--s9) 0;border-bottom:var(--bw) solid var(--rule)}
-.sec-head{display:grid;grid-template-columns:160px 1fr;gap:var(--s5);align-items:start;margin-bottom:var(--s7);border-top:var(--bw) solid var(--rule);padding-top:var(--s4)}
-.sec-head .num{font-family:var(--font-display);font-weight:900;font-variation-settings:"wdth" 75;font-size:clamp(3rem,7vw,5.5rem);line-height:.8;color:var(--accent)}
-.eyebrow{display:block;color:var(--muted);margin-bottom:var(--s3)}
-.lead{font-size:var(--t-md);color:var(--muted);max-width:60ch}
-footer{background:var(--ink);color:#A8A49C;font-size:var(--t-sm);padding:var(--s8) 0 var(--s9)}
-footer a{color:var(--bone)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-
-.wrap{max-width:880px}
-main{padding:var(--s8) 0 var(--s9)}
-main h1{font-size:clamp(2.5rem,7vw,4.5rem);max-width:14ch;padding-top:var(--s4);border-top:var(--bw) solid var(--rule)}
-main h2{font-size:var(--t-lg);margin-top:var(--s7);padding-top:var(--s3);border-top:var(--bw) solid var(--hair);display:flex;gap:var(--s3)}
-main h3{font-size:var(--t-md)}
-main ul,main ol{padding-left:var(--s5)}
-.pend{background:var(--paper);padding:0 var(--s1);border:var(--bw) dashed var(--muted);font-family:var(--font-mono);font-size:.85em}
-.meta{color:var(--muted)}
-.tw{overflow-x:auto;border:var(--bw) solid var(--rule);margin:var(--s4) 0}
-table{border-collapse:collapse;width:100%;font-size:var(--t-sm);background:var(--paper)}
-th,td{border:var(--bw) solid var(--hair);padding:var(--s2) var(--s3);text-align:left;vertical-align:top}
-th{background:var(--ink);color:var(--bone);font-family:var(--font-mono);font-size:var(--t-mono);text-transform:uppercase;letter-spacing:.06em;border-color:var(--ink)}
-.spec{grid-template-columns:repeat(3,1fr)}
-footer{padding:var(--s6) 0}
-@media (max-width:560px){.wrap{padding:0 var(--s4)}.spec{grid-template-columns:1fr}.spec div{border-right:0;border-bottom:var(--bw) solid var(--rule);padding:var(--s2) var(--s4)}.spec div:last-child{border-bottom:0}.logo small{display:none}}
-.check{border-color:var(--sea);color:var(--sea)}
-.logo-img{display:block;height:40px;width:auto}.logo picture{display:block}.foot-logo{display:block;height:56px;width:auto;margin:0 0 var(--s6)}@media (max-width:420px){.logo-img{height:36px;width:36px}}
-</style>
 </head>
-<body>
+<body class="doc" data-title-es="Términos y condiciones · SMILE COLOMBIA+" data-title-en="Terms and conditions · SMILE COLOMBIA+" data-desc-es="Términos de coordinación de SMILE COLOMBIA+. No prestamos servicios de salud." data-desc-en="SMILE COLOMBIA+ coordination terms. We do not provide health services.">
 <a class="skip" href="#main"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
-<header><div class="wrap nav">
-  <a class="logo" href="index.html" aria-label="SMILE COLOMBIA+ · volver al inicio / back to home"><picture><source media="(max-width:420px)" srcset="brand/favicon.svg"><img class="logo-img" src="brand/logo-horizontal.svg" alt="SMILE COLOMBIA+" width="195" height="40"></picture><span class="sr-only"><span data-l="es"> · volver al inicio</span><span data-l="en"> · back to home</span></span></a>
-  <div class="lang" role="group" aria-label="Idioma">
-    <button type="button" data-set-lang="es" aria-pressed="true" lang="es">ES</button>
-    <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+<div id="cookie-banner" class="cookie-banner" hidden role="region" aria-label="Cookies">
+  <div class="wrap cookie-inner">
+    <div>
+      <p class="cookie-title"><span data-l="es">Cookies y almacenamiento local</span><span data-l="en">Cookies and local storage</span></p>
+      <p><span data-l="es">Esta versión no instala cookies. Si eliges un idioma o guardas un borrador, eso queda en el almacenamiento local de tu navegador. No activamos analítica ni publicidad.</span><span data-l="en">This version sets no cookies. If you choose a language or save a draft, that stays in your browser’s local storage. We do not turn on analytics or advertising.</span> <a href="cookies.html"><span data-l="es">Política de cookies</span><span data-l="en">Cookie policy</span></a></p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-ghost btn-text" id="cookie-essential"><span data-l="es">Solo lo esencial</span><span data-l="en">Essential only</span></button>
+      <button type="button" class="btn btn-wa btn-text" id="cookie-accept"><span data-l="es">Aceptar</span><span data-l="en">Accept</span></button>
+    </div>
   </div>
-</div></header>
+</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><picture><source media="(max-width:420px)" srcset="brand/favicon.svg"><img class="logo-img" src="brand/logo-horizontal.svg" alt="SMILE COLOMBIA+" width="195" height="40"></picture></a>
+    <nav aria-label="Menú principal" data-aria-es="Menú principal" data-aria-en="Main menu">
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 5h12M2 11h12"/></svg><span data-l="es">Menú</span><span data-l="en">Menu</span></button>
+      <ul class="menu" id="menu-principal">
+        <li><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a></li><li><a href="servicios.html"><span data-l="es">Servicios</span><span data-l="en">Services</span></a></li><li><a href="como-funciona.html"><span data-l="es">Cómo funciona</span><span data-l="en">How it works</span></a></li><li><a href="barranquilla.html"><span data-l="es">Barranquilla</span><span data-l="en">Barranquilla</span></a></li><li><a href="preguntas.html"><span data-l="es">Preguntas</span><span data-l="en">FAQ</span></a></li><li><a href="contacto.html"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a></li><li><a href="app/index.html"><span data-l="es">App</span><span data-l="en">App</span></a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language" data-aria-es="Idioma" data-aria-en="Language">
+        <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+      </div>
+      <a class="btn btn-wa btn-sm mail-link" href="mailto:contacto@smilecolombia.co"><span data-l="es">Valoración</span><span data-l="en">Assessment</span></a>
+    </div>
+  </div>
+</header>
 <main id="main"><div class="wrap">
 <div data-l="es" lang="es">
 <h1>Términos y condiciones</h1>
 <p class="meta">Vigente desde el 23 de octubre de 2026. Depósito 20 %; cancelación 100 %/>14 d, 50 %/7–14 d, 0 %/<7 d (salvo retracto).</p>
 <h2>1. Quiénes somos</h2>
-<p>SMILE COLOMBIA+ S.A.S. (en constitución), sociedad por acciones simplificada, domicilio Barranquilla, Atlántico, Colombia, contacto@smilecolombia.co. <b>SMILE COLOMBIA+ no presta servicios de salud</b> y no está inscrita como prestador en el REPS.</p>
-<h2>2. Objeto: coordinación</h2>
-<p>SMILE COLOMBIA+ coordina tu caso: valoración remota con el odontólogo (por fotos), agenda de citas, comunicación con la clínica, guía de viaje, recomendación de hospedaje y transporte (que tú contratas y pagas directamente al proveedor) y acompañamiento por correo. SMILE COLOMBIA+ no vende tiquetes, hotel ni transporte.</p>
-<h2>3. Mandato de recaudo</h2>
-<p>La clínica aliada, inscrita en el REPS, es quien presta y factura el tratamiento. SMILE COLOMBIA+ recauda el valor del tratamiento <b>a nombre y por cuenta de la clínica, como su mandataria</b>; ese dinero es de la clínica (ingreso para terceros) y SMILE COLOMBIA+ se lo transfiere. La clínica te entrega su factura por el tratamiento.</p>
-<h2>4. Autonomía y responsabilidad clínica</h2>
-<p>El diagnóstico, el plan clínico, el consentimiento informado, la historia clínica y la ejecución del tratamiento son responsabilidad exclusiva del odontólogo (con registro en ReTHUS) y de la clínica, que actúan con autonomía profesional. SMILE COLOMBIA+ no interviene en decisiones clínicas. La valoración por fotos es orientativa; el plan y el precio final se confirman en la consulta presencial. Ningún tratamiento garantiza un resultado específico.</p>
-<h2>5. Precios e IVA</h2>
+<p>SMILE COLOMBIA+ S.A.S. (en constitución), sociedad por acciones simplificada, domicilio Barranquilla, Atlántico, Colombia, contacto@smilecolombia.co. Es una <b>plataforma intermediaria</b>. <b>No presta los servicios</b> que se promocionan en el sitio. <b>No presta servicios de salud</b> y no está inscrita como prestador en el REPS.</p>
+<h2>2. Plataforma, intermediación y prestadores independientes</h2>
+<p>Desde Estados Unidos u otro país puedes conocer servicios prestados en Barranquilla y en Colombia. Quien presta el servicio es un <b>contratista independiente</b>, con su propio criterio, su factura y su responsabilidad. SMILE COLOMBIA+ no es su empleador ni su representante para el acto profesional, y no controla ese criterio.</p>
+<p>En esta versión el único servicio con ficha, precios de referencia y solicitud abierta es <b>ortodoncia y odontología general</b> (servicio insignia, de salud). Las demás categorías figuran como «Próximamente»: no tienen precio, prestador ni contrato. No se cobran.</p>
+<p>Para ese servicio dental, SMILE COLOMBIA+ coordina: valoración remota con el odontólogo (por fotos), agenda de citas, comunicación con la clínica, guía de viaje, recomendación de hospedaje y transporte (que tú contratas y pagas directamente al proveedor) y acompañamiento por correo. SMILE COLOMBIA+ no vende tiquetes, hotel ni transporte.</p>
+<h2>3. Mandato de recaudo del servicio dental</h2>
+<p>Estas reglas son del servicio dental abierto. La clínica aliada, inscrita en el REPS, es quien presta y factura el tratamiento. Es contratista independiente. SMILE COLOMBIA+ recauda el valor del tratamiento <b>a nombre y por cuenta de la clínica, como su mandataria</b>; ese dinero es de la clínica (ingreso para terceros) y SMILE COLOMBIA+ se lo transfiere. La clínica te entrega su factura por el tratamiento. No hay mandato de recaudo para categorías sin precio publicado.</p>
+<h2>4. Autonomía del prestador</h2>
+<p>El prestador dental es contratista independiente. El diagnóstico, el plan clínico, el consentimiento informado, la historia clínica y la ejecución del tratamiento son responsabilidad exclusiva del odontólogo (con registro en ReTHUS) y de la clínica, que actúan con autonomía profesional. SMILE COLOMBIA+ no interviene en decisiones clínicas. La valoración por fotos es orientativa; el plan y el precio final se confirman en la consulta presencial. Ningún tratamiento garantiza un resultado específico.</p>
+<h2>5. Precios e IVA del servicio dental</h2>
+<p>Los precios de esta sección son solo del servicio dental insignia. No hay tarifa publicada para otras categorías, y por eso tampoco hay cuadro de reembolso para ellas.</p>
 <ul>
 <li>Tratamiento: precio "desde" en USD (referencia en COP), orientativo y vigente hasta 31 de marzo de 2027. Lo fija la clínica. Se asume <b>exclusión de IVA (art. 476 ET)</b> si lo presta profesional habilitado.</li>
 <li>Tarifa de coordinación: USD 150 + IVA 19 %, fija e igual para cualquier tratamiento, facturada por SMILE COLOMBIA+.</li>
 <li>Depósito: 20 % del tratamiento; primero cubre la tarifa de coordinación y el resto va al tratamiento; <b>no reembolsable tras el inicio del servicio</b> (plan escrito + depósito).</li>
-<li>Comisiones del medio de pago y diferencia en cambio: <b>a cargo del paciente</b>; se muestran antes de pagar.. Medio de pago: transferencia internacional, Zelle o Wise.</li>
+<li>Comisiones del medio de pago y diferencia en cambio: <b>a cargo del paciente</b>; se muestran antes de pagar. Medio de pago: transferencia internacional, Zelle o Wise.</li>
 <li>Los odontólogos y la clínica no pagan a SMILE COLOMBIA+ por remitir pacientes (Ley 35 de 1989, art. 30).</li>
 </ul>
 <h2>6. Reembolsos, retracto y reversión</h2>
@@ -161,19 +86,22 @@ footer{padding:var(--s6) 0}
 <h1>Terms and conditions</h1>
 <p class="meta">Effective October 23, 2026. The Spanish version prevails.</p>
 <h2>1. Who we are</h2>
-<p>SMILE COLOMBIA+ S.A.S. (company in formation), a Colombian SAS company, address Barranquilla, Atlántico, Colombia, contacto@smilecolombia.co. <b>SMILE COLOMBIA+ does not provide health services</b> and is not registered as a provider in REPS.</p>
-<h2>2. Purpose: coordination</h2>
-<p>SMILE COLOMBIA+ coordinates your case: remote photo assessment with the dentist, appointment scheduling, communication with the clinic, travel guide, lodging and transport recommendations (which you book and pay directly to the provider) and email support. SMILE COLOMBIA+ does not sell flights, hotels or transport.</p>
-<h2>3. Collection mandate</h2>
-<p>The partner clinic, registered in REPS, provides and invoices the treatment. SMILE COLOMBIA+ collects the treatment price <b>in the clinic's name and on its behalf, as its agent</b>; that money belongs to the clinic and SMILE COLOMBIA+ transfers it. The clinic gives you its invoice for the treatment.</p>
-<h2>4. Clinical autonomy and responsibility</h2>
-<p>Diagnosis, clinical plan, informed consent, clinical records and treatment are the sole responsibility of the dentist (licensed in ReTHUS) and the clinic, who act with professional autonomy. SMILE COLOMBIA+ does not take part in clinical decisions. The photo assessment is an estimate; the plan and final price are confirmed at the in-person visit. No treatment guarantees a specific result.</p>
-<h2>5. Prices and VAT</h2>
+<p>SMILE COLOMBIA+ S.A.S. (company in formation), a Colombian SAS company, address Barranquilla, Atlántico, Colombia, contacto@smilecolombia.co. It is an <b>intermediary platform</b>. <b>It does not provide the services</b> promoted on the site. <b>It does not provide health services</b> and is not registered as a provider in REPS.</p>
+<h2>2. Platform, intermediation and independent contractors</h2>
+<p>From the United States or another country you can learn about services provided in Barranquilla and in Colombia. The person who provides the service is an <b>independent contractor</b>, with their own judgment, invoice and responsibility. SMILE COLOMBIA+ is not their employer and is not their representative for the professional act, and it does not control that judgment.</p>
+<p>In this version the only service with a sheet, reference prices and an open request is <b>orthodontics and general dentistry</b> (the flagship, a health service). Other categories are marked “Coming soon”: they have no price, no provider and no contract. They are not charged.</p>
+<p>For that dental service, SMILE COLOMBIA+ coordinates: remote photo assessment with the dentist, appointment scheduling, communication with the clinic, a travel guide, lodging and transport recommendations (which you book and pay directly to the provider) and email support. SMILE COLOMBIA+ does not sell flights, hotels or transport.</p>
+<h2>3. Collection mandate for the dental service</h2>
+<p>These rules are for the open dental service. The partner clinic, registered in REPS, provides and invoices the treatment. It is an independent contractor. SMILE COLOMBIA+ collects the treatment price <b>in the clinic's name and on its behalf, as its agent</b>; that money belongs to the clinic and SMILE COLOMBIA+ transfers it. The clinic gives you its invoice for the treatment. There is no collection mandate for categories with no published price.</p>
+<h2>4. Provider autonomy</h2>
+<p>The dental provider is an independent contractor. Diagnosis, clinical plan, informed consent, clinical records and treatment are the sole responsibility of the dentist (licensed in ReTHUS) and the clinic, who act with professional autonomy. SMILE COLOMBIA+ does not take part in clinical decisions. The photo assessment is an estimate; the plan and final price are confirmed at the in-person visit. No treatment guarantees a specific result.</p>
+<h2>5. Dental-service prices and VAT</h2>
+<p>The prices in this section are only for the dental flagship. There is no published fee for other categories, and therefore no refund schedule for them.</p>
 <ul>
 <li>Treatment: "from" price in USD (COP reference), an estimate valid until March 31, 2027, set by the clinic. Assumed <b>VAT exclusion (Tax Code art. 476)</b> if provided by a licensed professional.</li>
 <li>Coordination fee: USD 150 + 19% VAT, fixed for any treatment, invoiced by SMILE COLOMBIA+.</li>
 <li>Deposit: 20% of treatment (applied first to coordination fee, remainder to treatment); <b>non-refundable after service start</b> (written plan + deposit).</li>
-<li>Payment fees and exchange difference: <b>borne by the patient</b>; shown before you pay.. Method: international transfer, Zelle or Wise.</li>
+<li>Payment fees and exchange difference: <b>borne by the patient</b>; shown before you pay. Method: international transfer, Zelle or Wise.</li>
 <li>Dentists and the clinic do not pay SMILE COLOMBIA+ for referrals (Law 35 of 1989, art. 30).</li>
 </ul>
 <h2>6. Refunds, withdrawal and reversal</h2>
@@ -192,22 +120,10 @@ footer{padding:var(--s6) 0}
 <footer><div class="wrap">
 <img class="foot-logo" src="brand/logo-horizontal-oscuro.svg" alt="SMILE COLOMBIA+" width="246" height="56">
 <p>SMILE COLOMBIA+ S.A.S. (en constitución) · Barranquilla, Atlántico, Colombia · contacto@smilecolombia.co</p>
-<p><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a> · <a href="terminos.html"><span data-l="es">Términos</span><span data-l="en">Terms</span></a> · <a href="reembolsos.html"><span data-l="es">Reembolsos y retracto</span><span data-l="en">Refunds</span></a> · <a href="privacidad.html"><span data-l="es">Privacidad</span><span data-l="en">Privacy</span></a> · <a href="https://www.sic.gov.co" target="_blank" rel="noopener">SIC<span class="sr-only"><span data-l="es"> (se abre en una pestaña nueva)</span><span data-l="en"> (opens in a new tab)</span></span></a></p>
+<p><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a> · <a href="terminos.html"><span data-l="es">Términos</span><span data-l="en">Terms</span></a> · <a href="reembolsos.html"><span data-l="es">Reembolsos y retracto</span><span data-l="en">Refunds</span></a> · <a href="privacidad.html"><span data-l="es">Privacidad</span><span data-l="en">Privacy</span></a> · <a href="cookies.html"><span data-l="es">Cookies</span><span data-l="en">Cookies</span></a> · <a href="contacto.html"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a> · <a href="https://www.sic.gov.co" target="_blank" rel="noopener">SIC<span class="sr-only"><span data-l="es"> (se abre en una pestaña nueva)</span><span data-l="en"> (opens in a new tab)</span></span></a></p>
 </div></footer>
-<script>
-(function(){
-  var T={es:"Términos y condiciones",en:"Terms and conditions"};
-  function setLang(l){
-    if(l!=="es"&&l!=="en")l="es";
-    document.documentElement.lang=l; document.title=T[l]+" · SMILE COLOMBIA+";
-    document.querySelectorAll("[data-set-lang]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-set-lang")===l?"true":"false");});
-    try{localStorage.setItem("lang",l);}catch(e){}
-  }
-  var l="es"; try{var s=localStorage.getItem("lang"); if(s==="es"||s==="en")l=s;}catch(e){}
-  var q=new URLSearchParams(location.search).get("lang"); if(q==="es"||q==="en")l=q;
-  document.querySelectorAll("[data-set-lang]").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-set-lang"));});});
-  setLang(l);
-})();
-</script>
+<script src="js/catalog.js"></script>
+<script src="js/site.js"></script>
+
 </body>
 </html>
