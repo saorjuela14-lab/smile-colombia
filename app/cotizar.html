@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var l="en";try{var s=localStorage.getItem("lang");if(s==="es"||s==="en")l=s;else if((navigator.language||"").toLowerCase().indexOf("es")===0)l="es";}catch(e){}document.documentElement.lang=l;})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote · SMILE COLOMBIA+</title>
+<meta name="description" content="Reference quote tool using published fees. It does not charge you.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="../brand/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../brand/favicon-16.png">
+<link rel="apple-touch-icon" href="../brand/icono-app-180.png">
+<meta name="theme-color" content="#171512">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171512">
+</head>
+<body class="app-body" data-title-es="Cotizador · SMILE COLOMBIA+" data-title-en="Quote · SMILE COLOMBIA+" data-desc-es="Cotizador de referencia con las tarifas publicadas. No cobra." data-desc-en="Reference quote tool using published fees. It does not charge you.">
+<a class="skip" href="#app-content"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+<div id="cookie-banner" class="cookie-banner" hidden role="region" aria-label="Cookies">
+  <div class="wrap cookie-inner">
+    <div>
+      <p class="cookie-title"><span data-l="es">Cookies y almacenamiento local</span><span data-l="en">Cookies and local storage</span></p>
+      <p><span data-l="es">Esta versión no instala cookies. Si eliges un idioma o guardas un borrador, eso queda en el almacenamiento local de tu navegador. No activamos analítica ni publicidad.</span><span data-l="en">This version sets no cookies. If you choose a language or save a draft, that stays in your browser’s local storage. We do not turn on analytics or advertising.</span> <a href="../cookies.html"><span data-l="es">Política de cookies</span><span data-l="en">Cookie policy</span></a></p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-ghost btn-text" id="cookie-essential"><span data-l="es">Solo lo esencial</span><span data-l="en">Essential only</span></button>
+      <button type="button" class="btn btn-wa btn-text" id="cookie-accept"><span data-l="es">Aceptar</span><span data-l="en">Accept</span></button>
+    </div>
+  </div>
+</div>
+<header class="app-top">
+  <a class="logo" href="../index.html"><picture><source media="(max-width:420px)" srcset="../brand/favicon.svg"><img class="logo-img" src="../brand/logo-horizontal.svg" alt="SMILE COLOMBIA+" width="195" height="40"></picture></a>
+  <p class="app-phase"><span data-l="es">Fase 1 · sin servidor</span><span data-l="en">Phase 1 · no server</span></p>
+  <div class="lang" role="group" aria-label="Language" data-aria-es="Idioma" data-aria-en="Language">
+    <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+    <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+  </div>
+</header>
+<div class="sample-banner" role="note"><strong>EJEMPLO</strong> <span data-l="es">Datos de interfaz, no de un paciente. No se envían a un servidor. No es consejo médico.</span><span data-l="en">Interface sample data, not a patient. Nothing is sent to a server. Not medical advice.</span></div>
+    <div class="app-layout">
+      <nav class="app-side" aria-label="App"><a href="servicios.html"><span data-l="es">Servicios</span><span data-l="en">Services</span></a><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a><a href="cotizar.html" aria-current="page"><span data-l="es">Cotizar</span><span data-l="en">Quote</span></a><a href="valoracion.html"><span data-l="es">Valoración</span><span data-l="en">Assessment</span></a><a href="plan.html"><span data-l="es">Mi plan</span><span data-l="en">My plan</span></a><a href="viaje.html"><span data-l="es">Viaje</span><span data-l="en">Trip</span></a><a href="mensajes.html"><span data-l="es">Mensajes</span><span data-l="en">Messages</span></a><a href="documentos.html"><span data-l="es">Documentos</span><span data-l="en">Documents</span></a><a href="pagos.html"><span data-l="es">Pagos</span><span data-l="en">Payments</span></a><a href="perfil.html"><span data-l="es">Perfil</span><span data-l="en">Profile</span></a></nav>
+      <main class="app-main" id="app-content"><p class="stamp"><span data-l="es">Tarifas publicadas</span><span data-l="en">Published fees</span></p>
+        <h1><span data-l="es">Arma el total de referencia</span><span data-l="en">Build the reference total</span></h1>
+        <p><span data-l="es">Módulo dental, el único con precio publicado. Nada está preseleccionado. Elige un paquete.</span><span data-l="en">Dental module, the only one with a published price. Nothing is pre-selected. Choose a package.</span></p>
+        <form id="quote-form" class="choice-grid" action="#">
+          <label class="choice"><input type="radio" name="pkg" value="chequeo"> <span><strong><span data-l="es">Chequeo integral + plan</span><span data-l="en">Full check-up + plan</span></strong><br><span data-l="es">Tratamiento desde USD 120</span><span data-l="en">Treatment from USD 120</span></span></label>
+          <label class="choice"><input type="radio" name="pkg" value="express"> <span><strong><span data-l="es">Sonrisa express</span><span data-l="en">Express smile</span></strong><br><span data-l="es">Tratamiento desde USD 450</span><span data-l="en">Treatment from USD 450</span></span></label>
+          <label class="choice"><input type="radio" name="pkg" value="ortodoncia"> <span><strong><span data-l="es">Ortodoncia en tus viajes</span><span data-l="en">Orthodontics on your trips</span></strong><br><span data-l="es">Tratamiento desde USD 2,000</span><span data-l="en">Treatment from USD 2,000</span></span></label>
+        </form>
+        <div id="quote-out" class="dossier quote-out" hidden></div>
+        <p><button type="button" class="btn btn-ghost btn-text" id="quote-download"><span data-l="es">Descargar resumen .txt</span><span data-l="en">Download summary .txt</span></button></p>
+        <h2><span data-l="es">Los tres totales, siempre visibles</span><span data-l="en">All three totals, always visible</span></h2>
+        
+<div class="tw"><table class="price-table">
+<caption class="sr-only">Reference totals</caption>
+<thead><tr>
+<th scope="col"><span data-l="es">Paquete</span><span data-l="en">Package</span></th>
+<th scope="col" class="num"><span data-l="es">Tratamiento desde</span><span data-l="en">Treatment from</span></th>
+<th scope="col" class="num"><span data-l="es">Coordinación</span><span data-l="en">Coordination</span></th>
+<th scope="col" class="num"><span data-l="es">IVA 19 %</span><span data-l="en">19% VAT</span></th>
+<th scope="col" class="num"><span data-l="es">Total de referencia</span><span data-l="en">Reference total</span></th>
+<th scope="col" class="num"><span data-l="es">Depósito 20 % del tratamiento</span><span data-l="en">Deposit 20% of treatment</span></th>
+</tr></thead>
+<tbody>
+<tr><th scope="row"><span data-l="es">Chequeo integral + plan</span><span data-l="en">Full check-up + plan</span></th><td class="num">USD 120.00</td><td class="num">USD 150.00</td><td class="num">USD 28.50</td><td class="num">USD 298.50</td><td class="num">USD 24.00</td></tr>
+<tr><th scope="row"><span data-l="es">Sonrisa express</span><span data-l="en">Express smile</span></th><td class="num">USD 450.00</td><td class="num">USD 150.00</td><td class="num">USD 28.50</td><td class="num">USD 628.50</td><td class="num">USD 90.00</td></tr>
+<tr><th scope="row"><span data-l="es">Ortodoncia en tus viajes</span><span data-l="en">Orthodontics on your trips</span></th><td class="num">USD 2,000.00</td><td class="num">USD 150.00</td><td class="num">USD 28.50</td><td class="num">USD 2,178.50</td><td class="num">USD 400.00</td></tr>
+</tbody></table></div>
+<p class="note"><span data-l="es">El IVA del 19 % se calcula solo sobre la tarifa de coordinación (USD 150 × 0,19 = USD 28,50). El tratamiento se muestra aparte: lo fija y lo factura la clínica; en los términos se asume exclusión de IVA si lo presta un profesional habilitado (art. 476 del Estatuto Tributario). Los pesos de la página de inicio son aproximados, a 4.000 COP por USD, y solo cubren el tratamiento “desde”, no el total. Total aproximado en pesos: chequeo COP 1.194.000, express COP 2.514.000, ortodoncia COP 8.714.000. En chequeo y express el depósito del 20 % es menor que la coordinación con IVA: el plan escrito, antes de pagar, debe decir cómo se cobra. Aquí no se cobra. No incluye vuelos, alojamiento, comisiones del medio de pago ni diferencia en cambio. Precios “desde”, vigentes hasta el 31 de marzo de 2027. Precio de referencia; se confirma por escrito en la valoración.</span><span data-l="en">The 19% VAT is calculated only on the coordination fee (USD 150 × 0.19 = USD 28.50). Treatment is shown separately: the clinic sets and invoices it; the terms assume VAT exclusion if a licensed professional provides it (Tax Code art. 476). Peso amounts on the home page are approximate, at 4,000 COP per USD, and cover only the “from” treatment price, not the total. Approximate total in pesos: check-up COP 1,194,000, express COP 2,514,000, orthodontics COP 8,714,000. For the check-up and express packages, the 20% deposit is less than coordination plus VAT: the written plan must say how the charge works before you pay. Nothing is charged here. Flights, lodging, payment fees and exchange differences are not included. “From” prices, valid until March 31, 2027. Reference price; confirmed in writing at the assessment.</span></p></main>
+    </div>
+    <footer class="app-footer"><div class="wrap"><span data-l="es">SMILE COLOMBIA+ es intermediaria, no prestadora. Prestadores independientes. Fase 1 sin cuenta. Correo: contacto@smilecolombia.co. </span><span data-l="en">SMILE COLOMBIA+ is an intermediary, not the provider. Independent contractors. Phase 1 has no account. Email: contacto@smilecolombia.co. </span><a href="../index.html"><span data-l="es">Volver al sitio</span><span data-l="en">Back to the site</span></a> · <a href="../privacidad.html"><span data-l="es">Datos</span><span data-l="en">Data</span></a> · <a href="../cookies.html"><span data-l="es">Cookies</span><span data-l="en">Cookies</span></a></div></footer>
+<script src="../js/catalog.js"></script>
+<script src="../js/prices.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/app.js"></script>
+
+</body>
+</html>

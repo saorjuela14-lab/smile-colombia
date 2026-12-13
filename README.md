@@ -1,5 +1,7 @@
-# Smile Colombia (MVP)
+# SMILE COLOMBIA+
 
-Landing estática de turismo dental. Precios orientativos. Ver PLACEHOLDERS en el bot de proyecto.
+Plataforma (sitio y app) para conocer servicios prestados en Barranquilla, Colombia. El servicio insignia abierto es ortodoncia y odontología general. Las otras categorías están en Próximamente, sin precio ni prestador.
 
-Site: https://saorjuela14-lab.github.io/smile-colombia/
+El sitio de producción sigue en GitHub Pages desde `main`: https://saorjuela14-lab.github.io/smile-colombia/
+
+Esta fase no se fusiona a `main` y no cambia esa configuración. La especificación está en `docs/SPEC.md`. El checklist legal está en `docs/LEGAL-CHECKLIST.md`.

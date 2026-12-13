@@ -1,0 +1,168 @@
+/* App fase 1 — dossier de coordinación. Misma tinta, hueso y mar que el sitio. */
+.app-body { background: var(--bone); min-height: 100vh; }
+.app-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: var(--s3) var(--s5);
+  border-bottom: var(--bw) solid var(--ink);
+  background: var(--bone);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+.app-phase {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sample-banner {
+  background: var(--ink);
+  color: var(--bone);
+  padding: var(--s3) var(--s5);
+  font-size: var(--t-sm);
+}
+.sample-banner strong {
+  color: #E07A2E;
+  font-family: var(--font-mono);
+  letter-spacing: .08em;
+  font-weight: 700;
+}
+.app-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: calc(100vh - 120px);
+}
+.app-side {
+  border-right: var(--bw) solid var(--ink);
+  padding: var(--s4) 0;
+  background: var(--paper);
+}
+.app-side a {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+  padding: var(--s3) var(--s4);
+  font-weight: 700;
+  border-left: 3px solid transparent;
+}
+.app-side a:hover { background: var(--bone); }
+.app-side a[aria-current="page"] {
+  border-left-color: var(--accent);
+  background: var(--bone);
+}
+.app-side .side-label {
+  display: block;
+  padding: var(--s2) var(--s4);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.app-main { padding: var(--s6) var(--s5) var(--s9); max-width: 920px; }
+.app-main h1 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  max-width: 14ch;
+}
+.dossier {
+  border: var(--bw) solid var(--ink);
+  background: var(--paper);
+  padding: var(--s5);
+  margin: 0 0 var(--s4);
+  position: relative;
+}
+.dossier h2 { font-size: var(--t-lg); margin-bottom: var(--s3); }
+.stamp {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--sea);
+  margin: 0 0 var(--s3);
+}
+.row-list { list-style: none; margin: 0; padding: 0; }
+.row-list li {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: var(--s3);
+  padding: var(--s3) 0;
+  border-top: var(--bw) solid var(--hair);
+  font-size: var(--t-sm);
+}
+.row-list .k { font-family: var(--font-mono); font-size: var(--t-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.choice-grid { display: grid; gap: var(--s3); }
+.choice {
+  display: grid;
+  grid-template-columns: 1.25rem 1fr;
+  gap: var(--s3);
+  align-items: start;
+  border: var(--bw) solid var(--ink);
+  background: var(--paper);
+  padding: var(--s4);
+}
+.choice input { margin-top: .35rem; accent-color: var(--accent); }
+.quote-out { margin-top: var(--s5); }
+.disabled-action {
+  opacity: 1;
+  background: var(--paper);
+  color: var(--muted);
+  border: var(--bw) dashed var(--ink);
+  min-height: 48px;
+  padding: var(--s3) var(--s4);
+  font: inherit;
+  width: 100%;
+  text-align: left;
+  cursor: not-allowed;
+}
+.thread {
+  border: var(--bw) dashed var(--ink);
+  padding: var(--s4);
+  background: var(--bone);
+}
+.check-item {
+  display: grid;
+  grid-template-columns: 1.25rem 1fr;
+  gap: var(--s3);
+  padding: var(--s3) 0;
+  border-bottom: var(--bw) solid var(--hair);
+}
+.app-footer {
+  border-top: var(--bw) solid var(--ink);
+  padding: var(--s5);
+  color: var(--muted);
+  font-size: var(--t-sm);
+}
+.app-footer a { color: var(--accent-ink); }
+
+@media (max-width: 800px) {
+  .app-top { flex-wrap: wrap; }
+  .app-layout { grid-template-columns: 1fr; }
+  .app-side {
+    position: sticky;
+    top: 64px;
+    z-index: 20;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    border-right: 0;
+    border-bottom: var(--bw) solid var(--ink);
+    padding: 0;
+  }
+  .app-side .side-label { display: none; }
+  .app-side a {
+    white-space: nowrap;
+    border-left: 0;
+    border-bottom: 3px solid transparent;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+  }
+  .app-side a[aria-current="page"] { border-bottom-color: var(--accent); }
+  .row-list li { grid-template-columns: 1fr; gap: var(--s1); }
+  .app-main { padding: var(--s5) var(--s4) var(--s8); }
+}
