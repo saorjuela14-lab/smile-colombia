@@ -43,7 +43,8 @@
         return;
       }
       try { localStorage.setItem(KEYS.quote, picked); } catch (e) {}
-      var q = window.SC_PRICES.quote(picked);
+      var tripSaved = read("sc_trip") || {};
+      var q = window.SC_PRICES.quote(picked, tripSaved.nights);
       var name = lang() === "es" ? q.pkg.nameEs : q.pkg.nameEn;
       var stay = lang() === "es" ? q.pkg.stayEs : q.pkg.stayEn;
       var gap = "";
@@ -66,15 +67,17 @@
         row(t("Tratamiento desde", "Treatment from"), window.SC_PRICES.usd(q.pkg.treatmentUsd)) +
         row(t("Coordinación", "Coordination"), window.SC_PRICES.usd(q.coordinationUsd)) +
         row(t("IVA 19 % solo sobre la coordinación", "19% VAT on coordination only"), window.SC_PRICES.usd(q.vatUsd)) +
-        row(t("Total de referencia", "Reference total"), window.SC_PRICES.usd(q.totalUsd)) +
+        row(t("Traslado aeropuerto BAQ, ida y vuelta (incluido)", "BAQ airport transfer, round trip (included)"), q.transferUsd !== null ? window.SC_PRICES.usd(q.transferUsd) : t("Por confirmar", "To be confirmed")) +
+        row(q.nights ? t("Hotel, " + q.nights + " noches (incluido)", "Hotel, " + q.nights + " nights (included)") : t("Hotel (incluido)", "Hotel (included)"), q.hotelUsd !== null ? window.SC_PRICES.usd(q.hotelUsd) : t("Por confirmar", "To be confirmed")) +
+        row(q.totalComplete ? t("Total de referencia", "Reference total") : t("Total de referencia sin traslado ni hotel", "Reference total before transfer and hotel"), window.SC_PRICES.usd(q.totalUsd)) +
         row(t("Depósito publicado (20 % del tratamiento)", "Published deposit (20% of treatment)"), window.SC_PRICES.usd(q.depositUsd)) +
         row(t("Pesos aproximados del total (tasa 4.000)", "Approximate pesos for the total (rate 4,000)"), window.SC_PRICES.cop(q.copTotalApprox)) +
         "</tbody></table>" +
         "<p>" + stay + "</p>" +
         "<p>" + gap + "</p>" +
         "<p>" + t(
-          "No incluye vuelos, alojamiento, comisiones del medio de pago ni diferencia en cambio. Esos valores se informan antes de pagar; aquí no hay cifra porque no hay cobro. Vigente como precio de referencia hasta el 31 de marzo de 2027. Se confirma por escrito en la valoración.",
-          "Flights, lodging, payment fees and exchange differences are not included. Those amounts are shown before you pay; there is no figure here because nothing is charged. Reference price valid until March 31, 2027. Confirmed in writing at the assessment."
+          "Incluye traslado y hotel; sus tarifas se confirman en tu plan escrito. No incluye vuelos, comisiones del medio de pago ni diferencia en cambio. Esos valores se informan antes de pagar; aquí no hay cifra porque no hay cobro. Vigente como precio de referencia hasta el 31 de marzo de 2027. Se confirma por escrito en la valoración.",
+          "Transfer and hotel are included; their rates are confirmed in your written plan. Flights, payment fees and exchange differences are not included. Those amounts are shown before you pay; there is no figure here because nothing is charged. Reference price valid until March 31, 2027. Confirmed in writing at the assessment."
         ) + "</p>";
     }
     function row(k, v) {
