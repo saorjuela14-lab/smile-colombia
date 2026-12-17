@@ -249,6 +249,37 @@
     });
   }
 
+  var trip = document.getElementById("trip-form");
+  if (trip) {
+    var FLIGHT = /^[A-Z0-9]{2}\s?\d{1,4}$/;
+    var saved = read("sc_trip") || {};
+    if (saved.flight) trip.elements.flight.value = saved.flight;
+    if (saved.arrival) trip.elements.arrival.value = saved.arrival;
+    if (saved.nights) trip.elements.nights.value = saved.nights;
+    trip.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var note = document.getElementById("trip-status");
+      var flight = (trip.elements.flight.value || "").trim().toUpperCase().replace(/\s+/g, " ");
+      var arrival = trip.elements.arrival.value || "";
+      var nights = parseInt(trip.elements.nights.value, 10);
+      var errors = [];
+      if (!FLIGHT.test(flight)) errors.push(t("número de vuelo (ej. AA 1234)", "flight number (e.g. AA 1234)"));
+      if (!arrival || isNaN(Date.parse(arrival))) errors.push(t("fecha y hora de llegada", "arrival date and time"));
+      if (!(nights >= 1 && nights <= 30)) errors.push(t("noches entre 1 y 30", "nights between 1 and 30"));
+      note.hidden = false;
+      if (errors.length) {
+        note.textContent = t("Revisa: ", "Please check: ") + errors.join(", ") + ".";
+        return;
+      }
+      write("sc_trip", { flight: flight, arrival: arrival, nights: nights });
+      trip.elements.flight.value = flight;
+      note.textContent = t(
+        "Vuelo guardado solo en este dispositivo. En esta versión no se envía a nadie.",
+        "Flight saved only on this device. In this version it is not sent to anyone."
+      );
+    });
+  }
+
   var profile = document.getElementById("profile-form");
   if (profile) {
     var prof = read(KEYS.profile) || {};
@@ -272,7 +303,7 @@
     var wipe = document.getElementById("wipe-local");
     if (wipe) {
       wipe.addEventListener("click", function () {
-        ["sc_consents", "sc_draft", "sc_profile", "sc_checklist", "sc_quote_pkg"].forEach(function (k) {
+        ["sc_consents", "sc_draft", "sc_profile", "sc_checklist", "sc_quote_pkg", "sc_trip"].forEach(function (k) {
           try { localStorage.removeItem(k); } catch (e) {}
         });
         var note = document.getElementById("profile-status");
