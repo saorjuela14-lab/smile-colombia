@@ -1,8 +1,8 @@
 {
   "name": "SMILE COLOMBIA+",
   "short_name": "SMILE+",
-  "description": "Plataforma de servicios en Barranquilla. Fase 1: catálogo y módulo dental completo, con cotización de referencia y pantallas de ejemplo, sin cuenta.",
-  "start_url": "./index.html",
+  "description": "Plataforma de servicios en Barranquilla. Versión 0.1: el servicio abierto es SMILE COLOMBIA+ (ortodoncia y odontología), con solicitud y seguimiento.",
+  "start_url": "./servicios.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#F5EFE3",

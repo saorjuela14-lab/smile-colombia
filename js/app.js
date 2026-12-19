@@ -306,7 +306,7 @@
     var wipe = document.getElementById("wipe-local");
     if (wipe) {
       wipe.addEventListener("click", function () {
-        ["sc_consents", "sc_draft", "sc_profile", "sc_checklist", "sc_quote_pkg", "sc_trip"].forEach(function (k) {
+        ["sc_consents", "sc_draft", "sc_profile", "sc_checklist", "sc_quote_pkg", "sc_trip", "sc_solicitudes"].forEach(function (k) {
           try { localStorage.removeItem(k); } catch (e) {}
         });
         var note = document.getElementById("profile-status");

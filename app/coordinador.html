@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RrrJdHwqUgqHUUw/6jCVJr76tUyd8rmu0qA05hEE5Ms='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://utdtufvvwdcojrostijd.supabase.co; manifest-src 'self'; worker-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<script>(function(){var l="en";try{var s=localStorage.getItem("lang");if(s==="es"||s==="en")l=s;else if((navigator.language||"").toLowerCase().indexOf("es")===0)l="es";}catch(e){}document.documentElement.lang=l;})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordinator · SMILE COLOMBIA+</title>
+<meta name="description" content="Internal coordination panel.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="../brand/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../brand/favicon-16.png">
+<link rel="apple-touch-icon" href="../brand/icono-app-180.png">
+<meta name="theme-color" content="#171512">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171512">
+</head>
+<body class="app-body" data-title-es="Coordinador · SMILE COLOMBIA+" data-title-en="Coordinator · SMILE COLOMBIA+" data-desc-es="Panel interno de coordinación." data-desc-en="Internal coordination panel.">
+<a class="skip" href="#app-content"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+<div id="cookie-banner" class="cookie-banner" hidden role="region" aria-label="Cookies">
+  <div class="wrap cookie-inner">
+    <div>
+      <p class="cookie-title"><span data-l="es">Cookies y almacenamiento local</span><span data-l="en">Cookies and local storage</span></p>
+      <p><span data-l="es">Esta versión no instala cookies. Si eliges un idioma o guardas un borrador, eso queda en el almacenamiento local de tu navegador. No activamos analítica ni publicidad.</span><span data-l="en">This version sets no cookies. If you choose a language or save a draft, that stays in your browser’s local storage. We do not turn on analytics or advertising.</span> <a href="../cookies.html"><span data-l="es">Política de cookies</span><span data-l="en">Cookie policy</span></a></p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-ghost btn-text" id="cookie-essential"><span data-l="es">Solo lo esencial</span><span data-l="en">Essential only</span></button>
+      <button type="button" class="btn btn-wa btn-text" id="cookie-accept"><span data-l="es">Aceptar</span><span data-l="en">Accept</span></button>
+    </div>
+  </div>
+</div>
+<header class="app-top">
+  <a class="logo" href="../index.html"><picture><source media="(max-width:420px)" srcset="../brand/favicon.svg"><img class="logo-img" src="../brand/logo-horizontal.svg" alt="SMILE COLOMBIA+" width="195" height="40"></picture></a>
+  <p class="app-phase"><span data-l="es">Versión 0.1</span><span data-l="en">Version 0.1</span></p>
+  <div class="lang" role="group" aria-label="Language" data-aria-es="Idioma" data-aria-en="Language">
+    <button type="button" data-set-lang="es" aria-pressed="false" lang="es">ES</button>
+    <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+  </div>
+</header>
+<div class="sample-banner" role="note"><strong>v0.1</strong> <span data-l="es">Versión de prueba. Lo que envíes aquí sí se guarda en nuestra base de datos. No es consejo médico.</span><span data-l="en">Test version. What you send here is saved in our database. Not medical advice.</span></div>
+    <div class="app-layout">
+      <nav class="app-side" aria-label="App"><a href="servicios.html"><span data-l="es">Servicios</span><span data-l="en">Services</span></a><a href="solicitar.html"><span data-l="es">Solicitar</span><span data-l="en">Request</span></a><a href="mis-solicitudes.html"><span data-l="es">Mis solicitudes</span><span data-l="en">My requests</span></a><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a><a href="cotizar.html"><span data-l="es">Cotizar</span><span data-l="en">Quote</span></a><a href="valoracion.html"><span data-l="es">Valoración</span><span data-l="en">Assessment</span></a><a href="plan.html"><span data-l="es">Mi plan</span><span data-l="en">My plan</span></a><a href="viaje.html"><span data-l="es">Viaje</span><span data-l="en">Trip</span></a><a href="mensajes.html"><span data-l="es">Mensajes</span><span data-l="en">Messages</span></a><a href="documentos.html"><span data-l="es">Documentos</span><span data-l="en">Documents</span></a><a href="pagos.html"><span data-l="es">Pagos</span><span data-l="en">Payments</span></a><a href="perfil.html"><span data-l="es">Perfil</span><span data-l="en">Profile</span></a></nav>
+      <main class="app-main" id="app-content"><p class="stamp"><span data-l="es">Solo coordinación</span><span data-l="en">Coordination only</span></p>
+        <h1><span data-l="es">Panel del coordinador</span><span data-l="en">Coordinator panel</span></h1>
+        <form id="coord-login" class="form-grid" action="#" method="post" novalidate>
+          <div class="field"><label for="c-correo"><span data-l="es">Correo</span><span data-l="en">Email</span></label><input id="c-correo" name="correo" type="email" autocomplete="username" required></div>
+          <div class="field"><label for="c-clave"><span data-l="es">Contraseña (mínimo 10 caracteres)</span><span data-l="en">Password (at least 10 characters)</span></label><input id="c-clave" name="clave" type="password" minlength="10" autocomplete="current-password" required></div>
+          <p><button type="submit" class="btn btn-wa btn-text" value="entrar"><span data-l="es">Entrar</span><span data-l="en">Sign in</span></button>
+          <button type="submit" class="btn btn-ghost btn-text" value="crear"><span data-l="es">Crear mi cuenta</span><span data-l="en">Create my account</span></button></p>
+        </form>
+        <p id="coord-status" class="notice" role="status" hidden></p>
+        <section id="coord-panel" hidden>
+          <p><button type="button" class="btn btn-ghost btn-text" id="coord-salir"><span data-l="es">Salir</span><span data-l="en">Sign out</span></button></p>
+          <div class="table-scroll"><table class="price-table coord-table">
+            <thead><tr><th scope="col"><span data-l="es">Código</span><span data-l="en">Code</span></th><th scope="col"><span data-l="es">Paciente</span><span data-l="en">Patient</span></th><th scope="col"><span data-l="es">Paquete</span><span data-l="en">Package</span></th><th scope="col"><span data-l="es">Llegada</span><span data-l="en">Arrival</span></th><th scope="col"><span data-l="es">Estado</span><span data-l="en">Status</span></th><th scope="col"><span data-l="es">Mensaje al paciente</span><span data-l="en">Message to patient</span></th></tr></thead>
+            <tbody id="coord-filas"></tbody>
+          </table></div>
+        </section></main>
+    </div>
+    <footer class="app-footer"><div class="wrap"><span data-l="es">SMILE COLOMBIA+ es intermediaria, no prestadora. Prestadores independientes. Fase 1 sin cuenta. Correo: contacto@smilecolombia.co. </span><span data-l="en">SMILE COLOMBIA+ is an intermediary, not the provider. Independent contractors. Phase 1 has no account. Email: contacto@smilecolombia.co. </span><a href="../index.html"><span data-l="es">Volver al sitio</span><span data-l="en">Back to the site</span></a> · <a href="../privacidad.html"><span data-l="es">Datos</span><span data-l="en">Data</span></a> · <a href="../cookies.html"><span data-l="es">Cookies</span><span data-l="en">Cookies</span></a></div></footer>
+<script src="../js/catalog.js"></script>
+<script src="../js/prices.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/app.js"></script>
+<script src="../vendor/supabase-2.120.1.js"></script>
+<script src="../js/backend.js"></script>
+<script src="../js/coordinador.js"></script>
+
+</body>
+</html>

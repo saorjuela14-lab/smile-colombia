@@ -1,5 +1,5 @@
 /* Cascarón offline de la app. No sincroniza formularios ni datos de salud. */
-var CACHE = "smile-colombia-app-v5";
+var CACHE = "smile-colombia-app-v6";
 var ASSETS = [
   "./index.html",
   "./servicios.html",
